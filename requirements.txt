@@ -1,0 +1,12 @@
+numpy
+pandas
+scikit-learn
+nltk
+spacy
+transformers
+torch
+flask
+fastapi
+uvicorn
+chatterbot
+rasa

@@ -1,0 +1,10 @@
+✅ All required packages are installed successfully!
+numpy: 2.3.3
+pandas: 2.3.2
+scikit-learn: 1.7.2
+nltk: 3.9.1
+spacy: 3.8.7
+transformers: 4.56.2
+torch: 2.8.0
+flask: 3.1.2
+chatterbot: 1.2.3
